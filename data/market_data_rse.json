@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-05T03:15:28.837648Z",
-    "updated_it": "05/12/2026 03:15",
+    "updated": "2026-12-05T18:42:10.484492Z",
+    "updated_it": "05/12/2026 18:42",
     "regime": "RALLENTAMENTO",
     "regime_score": -0.98,
     "regime_score_usa": -1,
@@ -18,9 +18,9 @@
       "S&P500 -5.1% mensile (pressione ribassista)",
       "Spread BTP-Bund stabile (0.7%)",
       "Hang Seng -10.2% (debolezza China/HK)",
-      "Rame -11.3% — segnale rallentamento globale"
+      "Rame -12.9% — segnale rallentamento globale"
     ],
-    "btp_bund_diff": 0.7,
+    "btp_bund_diff": 0.6599999999999999,
     "fetch_ok": 20,
     "fetch_total": 20
   },
@@ -963,7 +963,7 @@
       "chg_month": -23.1,
       "sma20": 23.187,
       "vol20": 209.84,
-      "ts": "2026-12-05T03:15:27.037704Z"
+      "ts": "2026-12-05T18:42:06.929006Z"
     },
     "US10Y": {
       "ticker": "^TNX",
@@ -976,7 +976,7 @@
       "chg_month": 2.62,
       "sma20": 4.9986,
       "vol20": 20.37,
-      "ts": "2026-12-05T03:15:27.122327Z"
+      "ts": "2026-12-05T18:42:07.102466Z"
     },
     "US2Y": {
       "ticker": "^IRX",
@@ -989,7 +989,7 @@
       "chg_month": 4.8,
       "sma20": 4.1407,
       "vol20": 9.19,
-      "ts": "2026-12-05T03:15:27.207949Z"
+      "ts": "2026-12-05T18:42:07.328235Z"
     },
     "SP500": {
       "ticker": "^GSPC",
@@ -1002,7 +1002,7 @@
       "chg_month": -5.09,
       "sma20": 7357.9959,
       "vol20": 27.21,
-      "ts": "2026-12-05T03:15:27.301105Z"
+      "ts": "2026-12-05T18:42:07.552448Z"
     },
     "CRUDE": {
       "ticker": "CL=F",
@@ -1010,12 +1010,12 @@
       "cat": "commodity",
       "area": "global",
       "ok": true,
-      "price": 83.07,
-      "chg_week": -0.01,
-      "chg_month": -5.73,
-      "sma20": 85.097,
-      "vol20": 37.6,
-      "ts": "2026-12-05T03:15:27.383728Z"
+      "price": 83.15,
+      "chg_week": 0.08,
+      "chg_month": -5.64,
+      "sma20": 85.101,
+      "vol20": 37.56,
+      "ts": "2026-12-05T18:42:07.711968Z"
     },
     "GOLD": {
       "ticker": "GC=F",
@@ -1023,12 +1023,12 @@
       "cat": "commodity",
       "area": "global",
       "ok": true,
-      "price": 3820.1001,
-      "chg_week": 4.96,
-      "chg_month": -6.21,
-      "sma20": 3780.22,
-      "vol20": 33.39,
-      "ts": "2026-12-05T03:15:27.474421Z"
+      "price": 3783.3,
+      "chg_week": 3.95,
+      "chg_month": -7.11,
+      "sma20": 3778.38,
+      "vol20": 32.95,
+      "ts": "2026-12-05T18:42:07.879582Z"
     },
     "DOLLAR": {
       "ticker": "DX-Y.NYB",
@@ -1036,12 +1036,12 @@
       "cat": "fx",
       "area": "global",
       "ok": true,
-      "price": 104.945,
-      "chg_week": 0.9,
-      "chg_month": 3.38,
-      "sma20": 103.7013,
-      "vol20": 5.44,
-      "ts": "2026-12-05T03:15:27.559745Z"
+      "price": 104.9,
+      "chg_week": 0.86,
+      "chg_month": 3.34,
+      "sma20": 103.699,
+      "vol20": 5.46,
+      "ts": "2026-12-05T18:42:08.096090Z"
     },
     "EURUSD": {
       "ticker": "EURUSD=X",
@@ -1054,7 +1054,7 @@
       "chg_month": -3.75,
       "sma20": 1.0988,
       "vol20": 5.41,
-      "ts": "2026-12-05T03:15:27.655018Z"
+      "ts": "2026-12-05T18:42:08.356994Z"
     },
     "BITCOIN": {
       "ticker": "BTC-EUR",
@@ -1062,12 +1062,12 @@
       "cat": "crypto",
       "area": "global",
       "ok": true,
-      "price": 40656.3008,
-      "chg_week": -25.87,
-      "chg_month": -34.33,
-      "sma20": 54655.4016,
-      "vol20": 69.8,
-      "ts": "2026-12-05T03:15:27.739511Z"
+      "price": 40340.0508,
+      "chg_week": -26.26,
+      "chg_month": -30.66,
+      "sma20": 53771.8082,
+      "vol20": 62.4,
+      "ts": "2026-12-05T18:42:08.515100Z"
     },
     "COPPER": {
       "ticker": "HG=F",
@@ -1075,12 +1075,12 @@
       "cat": "commodity",
       "area": "global",
       "ok": true,
-      "price": 5.6765,
-      "chg_week": 2.89,
-      "chg_month": -11.35,
-      "sma20": 5.7863,
-      "vol20": 34.12,
-      "ts": "2026-12-05T03:15:27.824561Z"
+      "price": 5.578,
+      "chg_week": 1.11,
+      "chg_month": -12.88,
+      "sma20": 5.7814,
+      "vol20": 33.69,
+      "ts": "2026-12-05T18:42:08.742904Z"
     },
     "STOXX": {
       "ticker": "^STOXX50E",
@@ -1093,7 +1093,7 @@
       "chg_month": -0.48,
       "sma20": 6175.3715,
       "vol20": 21.55,
-      "ts": "2026-12-05T03:15:27.914760Z"
+      "ts": "2026-12-05T18:42:08.969010Z"
     },
     "DAX": {
       "ticker": "^GDAXI",
@@ -1106,7 +1106,7 @@
       "chg_month": -1.55,
       "sma20": 25781.175,
       "vol20": 20.46,
-      "ts": "2026-12-05T03:15:28.004394Z"
+      "ts": "2026-12-05T18:42:09.127659Z"
     },
     "CAC": {
       "ticker": "^FCHI",
@@ -1119,7 +1119,7 @@
       "chg_month": 1.73,
       "sma20": 8203.4871,
       "vol20": 15.41,
-      "ts": "2026-12-05T03:15:28.094062Z"
+      "ts": "2026-12-05T18:42:09.290582Z"
     },
     "FTSE": {
       "ticker": "^FTSE",
@@ -1132,7 +1132,7 @@
       "chg_month": 1.8,
       "sma20": 10702.3899,
       "vol20": 14.4,
-      "ts": "2026-12-05T03:15:28.179164Z"
+      "ts": "2026-12-05T18:42:09.451006Z"
     },
     "BTP10": {
       "ticker": "BTP10.MI",
@@ -1140,12 +1140,12 @@
       "cat": "rates",
       "area": "eu",
       "ok": true,
-      "price": 150.88,
-      "chg_week": 0.23,
-      "chg_month": 0.57,
-      "sma20": 150.024,
-      "vol20": 5.6,
-      "ts": "2026-12-05T03:15:28.268615Z"
+      "price": 151.91,
+      "chg_week": 0.81,
+      "chg_month": 1.16,
+      "sma20": 150.114,
+      "vol20": 6.04,
+      "ts": "2026-12-05T18:42:09.610216Z"
     },
     "BUND10": {
       "ticker": "EXX6.DE",
@@ -1153,12 +1153,12 @@
       "cat": "rates",
       "area": "eu",
       "ok": true,
-      "price": 111.0,
-      "chg_week": -0.59,
-      "chg_month": -0.13,
-      "sma20": 110.7841,
-      "vol20": 8.18,
-      "ts": "2026-12-05T03:15:28.388520Z"
+      "price": 112.26,
+      "chg_week": 0.94,
+      "chg_month": 0.5,
+      "sma20": 110.8177,
+      "vol20": 9.11,
+      "ts": "2026-12-05T18:42:09.797588Z"
     },
     "IHYG": {
       "ticker": "IHYG.MI",
@@ -1166,12 +1166,12 @@
       "cat": "credit",
       "area": "eu",
       "ok": true,
-      "price": 88.77,
-      "chg_week": 0.59,
-      "chg_month": 0.08,
-      "sma20": 88.579,
-      "vol20": 4.33,
-      "ts": "2026-12-05T03:15:28.508354Z"
+      "price": 88.72,
+      "chg_week": 0.26,
+      "chg_month": 0.05,
+      "sma20": 88.585,
+      "vol20": 4.32,
+      "ts": "2026-12-05T18:42:09.975556Z"
     },
     "IEAC": {
       "ticker": "IEAC.MI",
@@ -1179,12 +1179,12 @@
       "cat": "credit",
       "area": "eu",
       "ok": true,
-      "price": 117.38,
-      "chg_week": 0.33,
-      "chg_month": 0.36,
-      "sma20": 116.933,
-      "vol20": 2.29,
-      "ts": "2026-12-05T03:15:28.613661Z"
+      "price": 117.74,
+      "chg_week": 0.56,
+      "chg_month": 0.51,
+      "sma20": 116.967,
+      "vol20": 2.49,
+      "ts": "2026-12-05T18:42:10.156365Z"
     },
     "NIKKEI": {
       "ticker": "^N225",
@@ -1197,7 +1197,7 @@
       "chg_month": -3.61,
       "sma20": 59389.4109,
       "vol20": 40.38,
-      "ts": "2026-12-05T03:15:28.707108Z"
+      "ts": "2026-12-05T18:42:10.318844Z"
     },
     "HSI": {
       "ticker": "^HSI",
@@ -1210,11 +1210,11 @@
       "chg_month": -10.18,
       "sma20": 23072.2049,
       "vol20": 16.29,
-      "ts": "2026-12-05T03:15:28.836196Z"
+      "ts": "2026-12-05T18:42:10.483324Z"
     }
   },
   "probabilities": {
-    "petrolio_alto": 26,
+    "petrolio_alto": 27,
     "guerra_commerciale": 50,
     "crisi_taiwan": 25,
     "hormuz": 5,
@@ -1235,7 +1235,7 @@
     "rallentamento_cina": 70,
     "crisi_giappone": 15,
     "boom_asia_emergenti": 35,
-    "superciclo_commodity": 22,
+    "superciclo_commodity": 20,
     "dollaro_debole": 40,
     "bitcoin_mainstream": 45,
     "regolamentazione_crypto": 55,
