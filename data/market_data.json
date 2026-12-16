@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-16T09:39:00.730418Z",
-    "updated_it": "16/12/2026 09:39",
+    "updated": "2026-12-16T19:42:22.285839Z",
+    "updated_it": "16/12/2026 19:42",
     "source": "Yahoo Finance"
   },
   "data": {
@@ -9,81 +9,81 @@
       "ticker": "^GSPC",
       "n": "S&P 500",
       "ok": true,
-      "price": 6984.5801,
-      "chg_week": -3.29,
-      "ts": "2026-12-16T09:38:59.718717Z"
+      "price": 6972.9702,
+      "chg_week": -3.93,
+      "ts": "2026-12-16T19:42:20.770965Z"
     },
     "STOXX": {
       "ticker": "^STOXX50E",
       "n": "Euro Stoxx 50",
       "ok": true,
-      "price": 5983.6602,
-      "chg_week": -3.08,
-      "ts": "2026-12-16T09:38:59.826179Z"
+      "price": 5948.7202,
+      "chg_week": -4.21,
+      "ts": "2026-12-16T19:42:20.918242Z"
     },
     "FTSEMIB": {
       "ticker": "FTSEMIB.MI",
       "n": "FTSE MIB",
       "ok": true,
-      "price": 48715.0117,
-      "chg_week": -2.11,
-      "ts": "2026-12-16T09:38:59.936365Z"
+      "price": 48261.0195,
+      "chg_week": -4.34,
+      "ts": "2026-12-16T19:42:21.078309Z"
     },
     "DAX": {
       "ticker": "^GDAXI",
       "n": "DAX",
       "ok": true,
-      "price": 25010.3809,
-      "chg_week": -2.91,
-      "ts": "2026-12-16T09:39:00.055676Z"
+      "price": 24823.3691,
+      "chg_week": -4.43,
+      "ts": "2026-12-16T19:42:21.274099Z"
     },
     "VIX": {
       "ticker": "^VIX",
       "n": "VIX",
       "ok": true,
-      "price": 24.23,
-      "chg_week": 10.99,
-      "ts": "2026-12-16T09:39:00.164929Z"
+      "price": 23.5,
+      "chg_week": 13.36,
+      "ts": "2026-12-16T19:42:21.451322Z"
     },
     "US10Y": {
       "ticker": "^TNX",
       "n": "US 10Y Yield",
       "ok": true,
-      "price": 4.859,
-      "chg_week": -2.9,
-      "ts": "2026-12-16T09:39:00.270787Z"
+      "price": 4.891,
+      "chg_week": -0.93,
+      "ts": "2026-12-16T19:42:21.650158Z"
     },
     "EURUSD": {
       "ticker": "EURUSD=X",
       "n": "EUR/USD",
       "ok": true,
-      "price": 1.0723,
-      "chg_week": -1.32,
-      "ts": "2026-12-16T09:39:00.382893Z"
+      "price": 1.067,
+      "chg_week": -1.8,
+      "ts": "2026-12-16T19:42:21.825077Z"
     },
     "GOLD": {
       "ticker": "GC=F",
       "n": "Gold",
       "ok": true,
-      "price": 3674.8,
-      "chg_week": -3.34,
-      "ts": "2026-12-16T09:39:00.493609Z"
+      "price": 3659.5,
+      "chg_week": -3.74,
+      "ts": "2026-12-16T19:42:21.959505Z"
     },
     "CRUDE": {
       "ticker": "CL=F",
       "n": "WTI Crude",
       "ok": true,
-      "price": 76.19,
-      "chg_week": -7.1,
-      "ts": "2026-12-16T09:39:00.613374Z"
+      "price": 78.36,
+      "chg_week": -4.45,
+      "ts": "2026-12-16T19:42:22.139388Z"
     },
     "BITCOIN": {
       "ticker": "BTC-EUR",
       "n": "Bitcoin EUR",
       "ok": true,
-      "price": 40860.7109,
-      "chg_week": -6.08,
-      "ts": "2026-12-16T09:39:00.730367Z"
+      "price": 40850.8906,
+      "chg_week": -6.1,
+      "ts": "2026-12-16T19:42:22.285760Z"
     }
   }
 }
